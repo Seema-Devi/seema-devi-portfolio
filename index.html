@@ -1,0 +1,840 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seema Devi | Data Scientist & Analyst</title>
+<meta name="description" content="Seema Devi's personal portfolio showcasing data science, analytics, machine learning and AI projects.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #101b35;
+    --navy-light: #192b4c;
+    --mint: #65e6c1;
+    --white: #ffffff;
+    --light: #f5f8fc;
+    --text: #536078;
+    --border: #e4eaf2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--light);
+    color: var(--navy);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    background: var(--navy);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--mint);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #dce5f2;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: var(--mint);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #101b35, #203b60);
+    color: white;
+    padding: 110px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-label {
+    color: var(--mint);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--mint);
+}
+
+.hero p {
+    color: #cbd5e5;
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--mint);
+    color: var(--navy);
+}
+
+.btn-outline {
+    border: 1px solid var(--mint);
+    color: var(--mint);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.hero-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+}
+
+.hero-icon {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.hero-card h3 {
+    color: var(--mint);
+    margin-bottom: 10px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: var(--text);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-text p {
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.info-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(16,27,53,0.05);
+}
+
+.info-card div {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.info-card div:last-child {
+    border: none;
+}
+
+/* SKILLS */
+
+.skills-section {
+    background: white;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    background: var(--light);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.skill-card h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tag {
+    background: #e4f8f1;
+    color: #176c55;
+    padding: 6px 11px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* PROJECTS */
+
+.project-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(16,27,53,0.06);
+    display: grid;
+    grid-template-columns: 0.85fr 1.4fr;
+    margin-bottom: 25px;
+}
+
+.project-visual {
+    background: linear-gradient(140deg, #14294a, #236b75);
+    color: white;
+    min-height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+}
+
+.project-info {
+    padding: 32px;
+}
+
+.project-info h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.project-info p {
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.project-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.project-links a {
+    color: #087c69;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* EXPERIENCE */
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+}
+
+.timeline-item {
+    background: white;
+    border-left: 4px solid var(--mint);
+    padding: 23px 28px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.timeline-item h3 {
+    font-size: 18px;
+}
+
+.timeline-item p {
+    color: var(--text);
+}
+
+.date {
+    color: #16866e;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* EDUCATION */
+
+.education-section {
+    background: white;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.education-card {
+    padding: 25px;
+    background: var(--light);
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.education-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.education-card p {
+    color: var(--text);
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+}
+
+.contact-section p {
+    color: #cbd5e5;
+    margin-bottom: 25px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-links a {
+    color: var(--mint);
+    border: 1px solid var(--mint);
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0a1428;
+    color: #aab7ca;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .hero-content,
+    .about-grid,
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-card {
+        max-width: 400px;
+    }
+}
+
+@media(max-width: 650px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        padding: 25px 6%;
+        gap: 18px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .skills-grid,
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    section {
+        padding: 65px 0;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="container">
+        <nav>
+            <a href="#home" class="logo">Seema<span>.</span></a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-content">
+        <div>
+            <span class="hero-label">Welcome to my portfolio</span>
+
+            <h1>
+                Hi, I'm <span>Seema Devi</span><br>
+                Data Scientist & Analyst
+            </h1>
+
+            <p>
+                I transform data into meaningful insights and develop
+                intelligent solutions using Python, machine learning,
+                deep learning and data visualisation.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="hero-icon">📊</div>
+            <h3>Data | AI | Innovation</h3>
+            <p>
+                Building data-driven applications and intelligent
+                solutions for real-world problems.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>Discover my background and professional interests</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    I am a Data Scientist and Analyst based in Auckland,
+                    New Zealand, with an academic background in Computer
+                    Science and experience in software development,
+                    teaching and statistical data work.
+                </p>
+
+                <p>
+                    I have completed a Graduate Diploma in Data Analytics,
+                    AI and Machine Learning at Level 7. My technical
+                    interests include predictive modelling, time-series
+                    forecasting, explainable AI and interactive dashboards.
+                </p>
+
+                <p>
+                    I enjoy combining analytical thinking and programming
+                    to solve practical problems and communicate insights
+                    through data.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div><strong>Name:</strong> Seema Devi</div>
+                <div><strong>Location:</strong> Auckland, New Zealand</div>
+                <div><strong>Role:</strong> Data Scientist & Analyst</div>
+                <div><strong>Qualification:</strong> Graduate Diploma Level 7</div>
+                <div><strong>Email:</strong> seema.panwar09@gmail.com</div>
+                <div><strong>Languages:</strong> English, Hindi</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills-section" id="skills">
+    <div class="container">
+        <div class="section-title">
+            <h2>Technical Skills</h2>
+            <p>Tools and technologies I work with</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>💻 Programming</h3>
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>📈 Data Analysis</h3>
+                <div class="tags">
+                    <span class="tag">Pandas</span>
+                    <span class="tag">NumPy</span>
+                    <span class="tag">EDA</span>
+                    <span class="tag">Data Cleaning</span>
+                    <span class="tag">Statistics</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>🤖 Machine Learning</h3>
+                <div class="tags">
+                    <span class="tag">Scikit-learn</span>
+                    <span class="tag">XGBoost</span>
+                    <span class="tag">Random Forest</span>
+                    <span class="tag">KNN</span>
+                    <span class="tag">PCA</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>🧠 Deep Learning & AI</h3>
+                <div class="tags">
+                    <span class="tag">TensorFlow</span>
+                    <span class="tag">Keras</span>
+                    <span class="tag">GRU</span>
+                    <span class="tag">SHAP</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>📊 Visualisation</h3>
+                <div class="tags">
+                    <span class="tag">Streamlit</span>
+                    <span class="tag">Power BI</span>
+                    <span class="tag">Tableau</span>
+                    <span class="tag">Matplotlib</span>
+                    <span class="tag">Plotly</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>☁️ Cloud & Development</h3>
+                <div class="tags">
+                    <span class="tag">Azure</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">Git</span>
+                    <span class="tag">GitHub Actions</span>
+                    <span class="tag">React</span>
+                    <span class="tag">Databricks</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="container">
+        <div class="section-title">
+            <h2>Featured Projects</h2>
+            <p>Selected work in data science and artificial intelligence</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-visual">🌿</div>
+
+            <div class="project-info">
+                <span class="date">GDDA713 GROUP CAPSTONE · AUCKLAND COUNCIL</span>
+
+                <h3>Auckland Air Quality Intelligence Dashboard</h3>
+
+                <p>
+                    An interactive Streamlit application developed in
+                    collaboration with Auckland Council to analyse urban
+                    air quality and forecast AQI, PM2.5 and NO₂.
+                </p>
+
+                <p>
+                    <strong>My role:</strong> Dashboard and GRU Model Developer.
+                    I contributed to Streamlit dashboard development,
+                    feature engineering, PCA preparation, GRU forecasting
+                    and model evaluation.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">Streamlit</span>
+                    <span class="tag">XGBoost</span>
+                    <span class="tag">GRU</span>
+                    <span class="tag">PCA</span>
+                    <span class="tag">SHAP</span>
+                </div>
+
+                <div class="project-links">
+                    <a href="https://auckland-aq-dashboard.streamlit.app/" target="_blank" rel="noopener">Live Dashboard ↗</a>
+
+                    <a href="https://github.com/Seema-Devi/AQ-Dashboard" target="_blank" rel="noopener">GitHub ↗</a>
+
+                    <a href="https://seema-devi.github.io/AQ-Dashboard/GDDA_713_A2_Team2.pdf" target="_blank" rel="noopener">Project Report ↗</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <div class="container">
+        <div class="section-title">
+            <h2>Professional Experience</h2>
+            <p>My professional journey</p>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span class="date">APRIL 2024 – JULY 2024</span>
+                <h3>Software Developer — Digital Health</h3>
+                <p>NIHI</p>
+                <p>
+                    Contributed to a patient-facing web application
+                    designed to help young people track gastric symptoms.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="date">FEBRUARY 2023 – DECEMBER 2023</span>
+                <h3>Statistical Data Technician</h3>
+                <p>Stats NZ</p>
+                <p>
+                    Worked in a statistical data environment supporting
+                    data-related tasks.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="date">JANUARY 2017 – JULY 2021</span>
+                <h3>Computer Science Lecturer</h3>
+                <p>CBSE</p>
+            </div>
+
+            <div class="timeline-item">
+                <span class="date">FEBRUARY 2011 – JANUARY 2014</span>
+                <h3>Assistant Professor — Computer Science</h3>
+                <p>IEC College of Engineering & Technology</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education-section" id="education">
+    <div class="container">
+        <div class="section-title">
+            <h2>Education & Certifications</h2>
+            <p>Academic background and professional development</p>
+        </div>
+
+        <div class="education-grid">
+
+            <div class="education-card">
+                <span class="date">2026</span>
+                <h3>Graduate Diploma in Data Analytics, AI & Machine Learning — Level 7</h3>
+                <p>NZSE</p>
+            </div>
+
+            <div class="education-card">
+                <span class="date">FEBRUARY – JULY 2024</span>
+                <h3>Advanced Software Developer (Cloud & AI)</h3>
+                <p>Mission Ready</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Master of Technology (MTech)</h3>
+                <p>Computer Science & Engineering — Maharishi Dayanand University</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Bachelor of Technology (BTech)</h3>
+                <p>Computer Science & Engineering — Dr. A.K. Technical University</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Software Developer (AI & Cloud)</h3>
+                <p>Mission Ready — May 2024</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Jira Fundamentals Badge</h3>
+                <p>Atlassian — May 2024</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+    <div class="container">
+        <div class="section-title">
+            <h2>Let's Connect</h2>
+            <p>
+                Interested in Data Science, Analytics, AI and Machine Learning?
+                I'd love to connect.
+            </p>
+        </div>
+
+        <div class="contact-links">
+            <a href="mailto:seema.panwar09@gmail.com">✉ Email Me</a>
+
+            <a href="https://www.linkedin.com/in/seema-d-bb565522b/" target="_blank" rel="noopener">LinkedIn</a>
+
+            <a href="https://github.com/Seema-Devi" target="_blank" rel="noopener">GitHub</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Seema Devi | Personal Portfolio</p>
+    <p>Turning Data into Insights and Ideas into Intelligent Solutions.</p>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+    });
+});
+</script>
+
+</body>
+</html>
